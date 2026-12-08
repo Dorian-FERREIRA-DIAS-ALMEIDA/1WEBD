@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="82ad8b6b-9910-4ba0-b6b5-4d943ed0ca98" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000027732331689" />
+      <entry key="MS500" value="1.0824537300551744" />
+      <entry key="S2" value="1.9672075262212234" />
+      <entry key="S5" value="2.8635624651982967" />
+      <entry key="S10" value="3.355508926904593" />
+      <entry key="S30" value="3.7653493352187217" />
+      <entry key="S60" value="3.8799918382375047" />
+      <entry key="M2" value="3.939308726991052" />
+      <entry key="M5" value="3.9755564062979265" />
+      <entry key="M10" value="3.987750173813301" />
+      <entry key="M15" value="3.9918272069181615" />
+      <entry key="M30" value="3.995910478919222" />
+      <entry key="H1" value="3.997954457687505" />
+      <entry key="H2" value="3.9989770333210246" />
+      <entry key="H4" value="3.9994884677698637" />
+      <entry key="D1" value="3.9999147378370967" />
+      <entry key="W1" value="3.9999878195246867" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9012528768505654" />
+      <entry key="MS500" value="1.0592349908049379" />
+      <entry key="S2" value="1.9386535864960734" />
+      <entry key="S5" value="2.8377053169641733" />
+      <entry key="S10" value="3.3381041044914355" />
+      <entry key="S30" value="3.758240722087457" />
+      <entry key="S60" value="3.8762503155624577" />
+      <entry key="M2" value="3.937389183919186" />
+      <entry key="M5" value="3.9747766196976944" />
+      <entry key="M10" value="3.987358263436642" />
+      <entry key="M15" value="3.99156548343812" />
+      <entry key="M30" value="3.995779391816019" />
+      <entry key="H1" value="3.9978888577171037" />
+      <entry key="H2" value="3.998944219221363" />
+      <entry key="H4" value="3.9994720571901965" />
+      <entry key="D1" value="3.999912002250127" />
+      <entry key="W1" value="3.9999874287145385" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NCb8QiGhujnVmaAbpp5uo99546" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/meter/Desktop/1WEBD/test-js",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.8311.213" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="82ad8b6b-9910-4ba0-b6b5-4d943ed0ca98" name="Changes" comment="" />
+      <created>1796753836797</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796753836797</updated>
+      <workItem from="1796753837883" duration="146000" />
+      <workItem from="1796754154042" duration="50000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
