@@ -1,4 +1,9 @@
-require('dotenv').config()
+const ombd = 'https://www.omdbapi.com/?apikey=ca62fdeb&s='
+const body = document.querySelector('body')
+const test = document.querySelector('#test')
+const input = document.querySelector('#input')
 
-const API = process.env.API
-console.log(API)
+test.addEventListener('submit', function(endive) {
+    endive.preventDefault()
+    console.log(input.value)
+})
