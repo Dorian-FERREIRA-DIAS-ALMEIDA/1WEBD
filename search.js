@@ -12,7 +12,8 @@ test.addEventListener('submit', async function(event) {
     for (let i = 0; i < 10; i++) {
         const li = document.createElement("li")
         liste.appendChild(li)
-        li.textContent = json.Search[i].Title
+        const a = document.createElement()
+        li.textContent = json.Search[i].
         console.log(json.Search[i])
     }
 })
