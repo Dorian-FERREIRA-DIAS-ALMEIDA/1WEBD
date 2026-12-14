@@ -20,3 +20,43 @@ body{
     justify-content: space-between;
     border-top: 1px #191a1c solid;
 }
+#footer>#text_footer{
+    margin-left: 2rem;
+}
+#footer>#github{
+    margin-right: 2rem;
+}
+.barre_top{
+    max-width: calc(100% - 2rem);
+    background-color: black;
+    margin: 7px 3rem;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    position: relative;
+    top: 15px;
+}
+.underline{
+    margin:10px;
+    color: aliceblue;
+}
+.underline:hover{
+    border-bottom: solid 2px aliceblue;
+}
+#search_button{
+    margin-right: 2rem;
+}
+#search_txt{
+    margin-left: auto;
+}
+#main_logo{
+    position-anchor: auto;
+    left: 0;
+    order: 0;
+    margin-right: 2rem;
+    margin-left: 1rem;
+}
+#search_bar{
+    position-area: center;
+}
