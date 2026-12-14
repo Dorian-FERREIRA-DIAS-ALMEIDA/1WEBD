@@ -1,21 +1,54 @@
-const ombd ='https://www.omdbapi.com/?apikey=ca62fdeb&'
-const body = document.querySelector('body')
+const omdb ='https://www.omdbapi.com/?apikey=ca62fdeb&s='
+const body = document.querySelector('#main')
 const form = document.querySelector('#form')
 const input = document.querySelector('#input')
 const liste = document.querySelector('#liste')
+const bouton = document.createElement('button')
+body.appendChild(bouton)
+let compteur = 0
+let page = 1
+let current = null
+let response = null
+bouton.innerHTML = 'Afficher plus'
 
-form.addEventListener('submit', async function(event) {
-    event.preventDefault()
-    const film = await fetch(ombd + 's=' + input.value)
-    const json = await film.json()
-    liste.replaceChildren()
-    for (let i = 0; i < 10; i++) {
-        const li = document.createElement("li")
-        liste.appendChild(li)
-        const a = document.createElement("a")
-        a.href = 'movie.html?id=' + json.Search[i].imdbID
-        a.innerHTML = json.Search[i].Title
-        li.appendChild(a)
-        console.log(json.Search[i])
+async function affiche() {
+    console.log(current)
+    if (response === "True") {
+        current = await (await fetch(omdb + input.value + '&page=' + page)).json()
+        for (let i = 0; i < 10; i++) {
+            console.log(compteur)
+            const div = document.createElement("div")
+            div.classList.add('div')
+            const img = document.createElement("img")
+            img.src = current.Search[compteur].Poster
+            img.alt = 'Poster'
+            const p = document.createElement("p")
+            const a = document.createElement("a")
+            a.href = 'movie.html?id=' + current.Search[compteur].imdbID
+            console.log(current)
+            a.innerHTML = current.Search[compteur].Title
+            p.appendChild(a)
+            div.appendChild(p)
+            div.appendChild(img)
+            liste.appendChild(div)
+            compteur += 1
+        }
     }
+}
+
+form.addEventListener('input', async function(event) {
+    event.preventDefault()
+    compteur = 0
+    page = 1
+    const film = await fetch(omdb + input.value + '&page=' + page)
+    current = await film.json()
+    response = current.Response
+    liste.replaceChildren()
+    await affiche()
+})
+
+bouton.addEventListener('click', async function() {
+    page += 1
+    compteur = 0
+    await affiche()
 })
