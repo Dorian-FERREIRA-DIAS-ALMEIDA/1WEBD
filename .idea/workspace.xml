@@ -7,8 +7,10 @@
   <component name="ChangeListManager">
     <list default="true" id="82ad8b6b-9910-4ba0-b6b5-4d943ed0ca98" name="Changes" comment="add logo and gitlogo">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/accueil.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/movie.html" beforeDir="false" afterPath="$PROJECT_DIR$/movie.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/movie.js" beforeDir="false" afterPath="$PROJECT_DIR$/movie.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reset.css" beforeDir="false" afterPath="$PROJECT_DIR$/reset.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/search.html" beforeDir="false" afterPath="$PROJECT_DIR$/search.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/search.js" beforeDir="false" afterPath="$PROJECT_DIR$/search.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
@@ -26,9 +28,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="JavaScript File" />
         <option value="HTML File" />
         <option value="CSS File" />
+        <option value="JavaScript File" />
       </list>
     </option>
   </component>
@@ -49,61 +51,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000103708" />
-      <entry key="S10" value="1.0000082479268906" />
-      <entry key="S30" value="1.0759977056880694" />
-      <entry key="S60" value="1.9173007606577583" />
-      <entry key="M2" value="5.265367646930283" />
-      <entry key="M5" value="15.248140531558617" />
-      <entry key="M10" value="28.11637336493456" />
-      <entry key="M15" value="40.078754353583875" />
-      <entry key="M30" value="75.31442082832817" />
-      <entry key="H1" value="143.24897082280447" />
-      <entry key="H2" value="271.64270112114605" />
-      <entry key="H4" value="451.7780632213369" />
-      <entry key="D1" value="796.0988288774093" />
-      <entry key="W1" value="891.5377790899715" />
+      <entry key="MS100" value="1.000053717171074" />
+      <entry key="MS500" value="1.192873381827534" />
+      <entry key="S2" value="2.554671534269014" />
+      <entry key="S5" value="4.687627263548981" />
+      <entry key="S10" value="7.074277532031847" />
+      <entry key="S30" value="11.672961150634205" />
+      <entry key="S60" value="15.443458711633271" />
+      <entry key="M2" value="22.383526670892053" />
+      <entry key="M5" value="35.763305038691556" />
+      <entry key="M10" value="48.18908038458681" />
+      <entry key="M15" value="58.28989992207091" />
+      <entry key="M30" value="89.90161779030836" />
+      <entry key="H1" value="155.84513855226618" />
+      <entry key="H2" value="286.6775054544333" />
+      <entry key="H4" value="505.3989452635294" />
+      <entry key="D1" value="1048.7557071082945" />
+      <entry key="W1" value="1224.7433594466934" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.1542554033292713E-121" />
-      <entry key="S2" value="7.494181619949863E-31" />
-      <entry key="S5" value="8.910250501673575E-13" />
-      <entry key="S10" value="9.450075795760424E-7" />
-      <entry key="S30" value="0.013284408725342239" />
-      <entry key="S60" value="0.3023540446611365" />
-      <entry key="M2" value="2.1944719378262354" />
-      <entry key="M5" value="9.04466297930721" />
-      <entry key="M10" value="16.46732751273293" />
-      <entry key="M15" value="21.23665730279184" />
-      <entry key="M30" value="30.055507716531825" />
-      <entry key="H1" value="42.07983147917736" />
-      <entry key="H2" value="62.54754145852141" />
-      <entry key="H4" value="89.0966232427377" />
-      <entry key="D1" value="134.44897167698213" />
-      <entry key="W1" value="145.9427385090143" />
+      <entry key="MS100" value="4.236603399270601E-43" />
+      <entry key="MS500" value="3.3527684690231847E-9" />
+      <entry key="S2" value="0.0076677126175929925" />
+      <entry key="S5" value="0.16454326796552374" />
+      <entry key="S10" value="0.5665444874723136" />
+      <entry key="S30" value="1.6162442828293893" />
+      <entry key="S60" value="2.4318439222794708" />
+      <entry key="M2" value="3.9243562419755813" />
+      <entry key="M5" value="7.3362272321846556" />
+      <entry key="M10" value="11.632631337439015" />
+      <entry key="M15" value="15.52739794788185" />
+      <entry key="M30" value="26.69199978742502" />
+      <entry key="H1" value="45.04613127931707" />
+      <entry key="H2" value="73.34435416550943" />
+      <entry key="H4" value="112.79134025282288" />
+      <entry key="D1" value="196.6566167750458" />
+      <entry key="W1" value="221.41959764945182" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0016197647379188314" />
-      <entry key="MS500" value="0.27662433827306804" />
-      <entry key="S2" value="0.725224716623707" />
-      <entry key="S5" value="0.8794052192299737" />
-      <entry key="S10" value="0.937775132144238" />
-      <entry key="S30" value="1.0674695189933174" />
-      <entry key="S60" value="2.202182723489933" />
-      <entry key="M2" value="7.428064384940698" />
-      <entry key="M5" value="24.242461137505362" />
-      <entry key="M10" value="44.53293756032002" />
-      <entry key="M15" value="61.26794273022787" />
-      <entry key="M30" value="105.3304991601154" />
-      <entry key="H1" value="185.29636456766556" />
-      <entry key="H2" value="334.162757503228" />
-      <entry key="H4" value="540.8535073997374" />
-      <entry key="D1" value="930.5421086428504" />
-      <entry key="W1" value="1037.4796251279558" />
+      <entry key="MS100" value="0.806646522303496" />
+      <entry key="MS500" value="1.064214800275354" />
+      <entry key="S2" value="2.322126428710242" />
+      <entry key="S5" value="4.598034173755158" />
+      <entry key="S10" value="7.376958493598408" />
+      <entry key="S30" value="13.099644217720758" />
+      <entry key="S60" value="17.747166601204693" />
+      <entry key="M2" value="26.217747411143325" />
+      <entry key="M5" value="43.04145327958595" />
+      <entry key="M10" value="59.779518247065376" />
+      <entry key="M15" value="73.78039478416028" />
+      <entry key="M30" value="116.55921355133292" />
+      <entry key="H1" value="200.8583848460976" />
+      <entry key="H2" value="359.99222717347885" />
+      <entry key="H4" value="618.1656336952244" />
+      <entry key="D1" value="1245.404526344092" />
+      <entry key="W1" value="1446.1616832448824" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -118,44 +120,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Attach to Node.js/Chrome.search.js.executor&quot;: &quot;Debug&quot;,
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.search.html.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Node.js.film.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.movie.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.search.js.executor&quot;: &quot;Debug&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/doria/PhpstormProjects/1WEBD&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/meter/AppData/Roaming/JetBrains/WebStorm2026.3/node/versions/26.13.1/node&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;settings.javascript.runtime&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Attach to Node.js/Chrome.search.js.executor": "Debug",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.index.html.executor": "Run",
+    "JavaScript Debug.search.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Node.js.film.js.executor": "Run",
+    "Node.js.index.js.executor": "Run",
+    "Node.js.movie.js.executor": "Run",
+    "Node.js.search.js.executor": "Debug",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/doria/PhpstormProjects/1WEBD",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "C:/Users/meter/AppData/Roaming/JetBrains/WebStorm2026.3/node/versions/26.13.1/node",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settings.ide.settings.web.browsers"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\doria\PhpstormProjects\1WEBD" />
     </key>
-  </component>
-  <component name="RunManager">
-    <configuration name="search.js" type="NodeJSConfigurationType" path-to-js-file="search.js" working-dir="$PROJECT_DIR$">
-      <method v="2" />
-    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -175,7 +173,7 @@
       <workItem from="1796754154042" duration="4073000" />
       <workItem from="1797180926456" duration="1945000" />
       <workItem from="1797238693721" duration="14325000" />
-      <workItem from="1797257957521" duration="4698000" />
+      <workItem from="1797257957521" duration="13299000" />
     </task>
     <task id="LOCAL-00001" summary="add logo and gitlogo">
       <option name="closed" value="true" />

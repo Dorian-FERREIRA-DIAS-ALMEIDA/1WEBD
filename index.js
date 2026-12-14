@@ -1,0 +1,53 @@
+const omdb ='https://www.omdbapi.com/?apikey=ca62fdeb&i='
+const body = document.querySelector('#main')
+const liste = document.querySelector('#new')
+let page = 1
+
+const violette_id = 'tt29122074'
+const doomsday_id = 'tt21357150'
+const dune_id = 'tt31378509'
+
+const violette = document.querySelector('#violette')
+const doomsday = document.querySelector('#doom')
+const dune = document.querySelector('#dune')
+
+async function tendance(id, div) {
+    const film = await(await fetch(omdb + id)).json()
+
+    const img = document.createElement("img")
+    const a = document.createElement("a")
+
+    a.textContent = film.Title
+    img.src = film.Poster
+    a.href = 'movie.html?id=' + id
+    div.appendChild(a)
+    div.appendChild(img)
+    console.log(film)
+}
+
+tendance(violette_id, violette)
+tendance(doomsday_id, doomsday)
+tendance(dune_id, dune)
+
+const bouton = document.querySelector('#button')
+
+bouton.addEventListener('click', async function() {
+    page += 1
+    current = await (await fetch('https://www.omdbapi.com/?apikey=ca62fdeb&y=2024&s=love&page=' + page)).json()
+    for (let i = 0; i < 10; i++) {
+        const div = document.createElement("div")
+        div.classList.add('div')
+        const img = document.createElement("img")
+        img.src = current.Search[i].Poster
+        img.alt = 'Poster'
+        const p = document.createElement("p")
+        const a = document.createElement("a")
+        a.href = 'movie.html?id=' + current.Search[i].imdbID
+        console.log(current)
+        a.innerHTML = current.Search[i].Title
+        p.appendChild(a)
+        div.appendChild(p)
+        div.appendChild(img)
+        liste.appendChild(div)
+    }
+})

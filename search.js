@@ -3,7 +3,7 @@ const body = document.querySelector('#main')
 const form = document.querySelector('#form')
 const input = document.querySelector('#input')
 const liste = document.querySelector('#liste')
-const bouton = document.createElement('button')
+const bouton = document.querySelector('#button')
 body.appendChild(bouton)
 let compteur = 0
 let page = 1
