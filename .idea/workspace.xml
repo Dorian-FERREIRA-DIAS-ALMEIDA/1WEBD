@@ -5,7 +5,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="82ad8b6b-9910-4ba0-b6b5-4d943ed0ca98" name="Changes" comment="add logo and gitlogo" />
+    <list default="true" id="82ad8b6b-9910-4ba0-b6b5-4d943ed0ca98" name="Changes" comment="add logo and gitlogo">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -42,61 +44,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.021645357408291" />
-      <entry key="MS500" value="4.247647604724177" />
-      <entry key="S2" value="6.5933737408013" />
-      <entry key="S5" value="8.814282181421344" />
-      <entry key="S10" value="13.889180076167579" />
-      <entry key="S30" value="36.55099768305935" />
-      <entry key="S60" value="54.19837110404581" />
-      <entry key="M2" value="71.01555057702521" />
-      <entry key="M5" value="95.01648732811675" />
-      <entry key="M10" value="114.4704293512785" />
-      <entry key="M15" value="127.63531882461392" />
-      <entry key="M30" value="162.41159820232494" />
-      <entry key="H1" value="229.89432465732992" />
-      <entry key="H2" value="361.54148046681166" />
-      <entry key="H4" value="581.1901127299716" />
-      <entry key="D1" value="1128.6255328899679" />
-      <entry key="W1" value="1306.3882991865896" />
+      <entry key="MS100" value="2.253079849606488" />
+      <entry key="MS500" value="3.9793977506324687" />
+      <entry key="S2" value="6.866593027428439" />
+      <entry key="S5" value="8.031385590767831" />
+      <entry key="S10" value="8.494387210445815" />
+      <entry key="S30" value="9.323875674246423" />
+      <entry key="S60" value="15.140689085166391" />
+      <entry key="M2" value="34.841253650574316" />
+      <entry key="M5" value="78.25147910264238" />
+      <entry key="M10" value="113.26014845260475" />
+      <entry key="M15" value="133.56938622746088" />
+      <entry key="M30" value="176.52045946294683" />
+      <entry key="H1" value="248.448611692281" />
+      <entry key="H2" value="382.4616681081897" />
+      <entry key="H4" value="603.7792479288488" />
+      <entry key="D1" value="1155.572022288732" />
+      <entry key="W1" value="1335.0492081909456" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="6.175239909698973E-160" />
-      <entry key="S2" value="1.5884677250961237E-40" />
-      <entry key="S5" value="1.3893291427315743E-16" />
-      <entry key="S10" value="1.6462528193566204E-8" />
-      <entry key="S30" value="0.004968910483231499" />
-      <entry key="S60" value="0.13483814950696396" />
-      <entry key="M2" value="0.9240744603049873" />
-      <entry key="M5" value="4.113847532434595" />
-      <entry key="M10" value="8.71095305330707" />
-      <entry key="M15" value="12.804338770105803" />
-      <entry key="M30" value="24.238757229772784" />
-      <entry key="H1" value="42.92616753878063" />
-      <entry key="H2" value="71.59768788387258" />
-      <entry key="H4" value="111.44020741938617" />
-      <entry key="D1" value="196.2620161058891" />
-      <entry key="W1" value="221.35607318011117" />
+      <entry key="MS500" value="1.9545817167366233E-294" />
+      <entry key="S2" value="3.7677180390502214E-74" />
+      <entry key="S5" value="4.929979862914528E-30" />
+      <entry key="S10" value="3.101105431190394E-15" />
+      <entry key="S30" value="2.848401283516305E-5" />
+      <entry key="S60" value="0.010208990124145915" />
+      <entry key="M2" value="0.25426815239347217" />
+      <entry key="M5" value="2.4551735222636912" />
+      <entry key="M10" value="6.729498073949697" />
+      <entry key="M15" value="10.780406964550165" />
+      <entry key="M30" value="22.240745929755462" />
+      <entry key="H1" value="41.11891214127968" />
+      <entry key="H2" value="70.07429672062597" />
+      <entry key="H4" value="110.24827087464942" />
+      <entry key="D1" value="195.91058509626683" />
+      <entry key="W1" value="221.2994061111745" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.9487878576823923" />
-      <entry key="MS500" value="4.181664928717044" />
-      <entry key="S2" value="6.564371202689351" />
-      <entry key="S5" value="8.798588127215693" />
-      <entry key="S10" value="13.878186528910556" />
-      <entry key="S30" value="36.54810775624241" />
-      <entry key="S60" value="54.32113678635507" />
-      <entry key="M2" value="71.91542037315247" />
-      <entry key="M5" value="99.09642550818569" />
-      <entry key="M10" value="123.14908798593814" />
-      <entry key="M15" value="140.4087542609396" />
-      <entry key="M30" value="186.6188741890402" />
-      <entry key="H1" value="272.7890343829119" />
-      <entry key="H2" value="433.1101811486047" />
-      <entry key="H4" value="692.6059333609362" />
-      <entry key="D1" value="1324.8797620499977" />
-      <entry key="W1" value="1527.743098158902" />
+      <entry key="MS100" value="2.208028899416324" />
+      <entry key="MS500" value="3.9411920749566165" />
+      <entry key="S2" value="6.841494729504366" />
+      <entry key="S5" value="8.018934113708225" />
+      <entry key="S10" value="8.487689781679002" />
+      <entry key="S30" value="9.32146672725095" />
+      <entry key="S60" value="15.148562185016685" />
+      <entry key="M2" value="35.08787207455966" />
+      <entry key="M5" value="80.68584754939901" />
+      <entry key="M10" value="119.96436798998405" />
+      <entry key="M15" value="144.32354251292935" />
+      <entry key="M30" value="198.7321965333511" />
+      <entry key="H1" value="289.5373273779403" />
+      <entry key="H2" value="452.5075624077543" />
+      <entry key="H4" value="714.003376744229" />
+      <entry key="D1" value="1351.4748316822472" />
+      <entry key="W1" value="1556.3473400343564" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -111,36 +113,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Attach to Node.js/Chrome.search.js.executor": "Debug",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "JavaScript Debug.index.html.executor": "Run",
-    "JavaScript Debug.search.html.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.film.js.executor": "Run",
-    "Node.js.index.js.executor": "Run",
-    "Node.js.movie.js.executor": "Run",
-    "Node.js.search.js.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "javascript.preferred.runtime.type.id": "node",
-    "last_opened_file_path": "C:/Users/doria/PhpstormProjects/1WEBD",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "C:/Users/meter/AppData/Roaming/JetBrains/WebStorm2026.3/node/versions/26.13.1/node",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settings.ide.settings.web.browsers"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Attach to Node.js/Chrome.search.js.executor&quot;: &quot;Debug&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.search.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.film.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.movie.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.search.js.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/doria/PhpstormProjects/1WEBD&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/meter/AppData/Roaming/JetBrains/WebStorm2026.3/node/versions/26.13.1/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.ide.settings.web.browsers&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\doria\PhpstormProjects\1WEBD" />
@@ -165,6 +167,7 @@
       <workItem from="1797180926456" duration="1945000" />
       <workItem from="1797238693721" duration="14325000" />
       <workItem from="1797257957521" duration="13552000" />
+      <workItem from="1797291527021" duration="702000" />
     </task>
     <task id="LOCAL-00001" summary="add logo and gitlogo">
       <option name="closed" value="true" />
