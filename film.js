@@ -1,4 +1,18 @@
-require('dotenv').config()
+const ombd ='https://www.omdbapi.com/?apikey=ca62fdeb&s='
+const body = document.querySelector('body')
+const test = document.querySelector('#test')
+const input = document.querySelector('#input')
+const liste = document.querySelector('#liste')
 
-const API = process.env.API
-console.log(API)
+test.addEventListener('submit', async function(event) {
+    event.preventDefault()
+    const film = await fetch(ombd + input.value)
+    const json = await film.json()
+    liste.replaceChildren()
+    for (let i = 0; i < 10; i++) {
+        const li = document.createElement("li")
+        liste.appendChild(li)
+        li.textContent = json.Search[i].Title
+        console.log(json.Search[i])
+    }
+})
