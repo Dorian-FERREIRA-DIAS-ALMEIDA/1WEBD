@@ -12,20 +12,17 @@ let response = null
 bouton.innerHTML = 'Afficher plus'
 
 async function affiche() {
-    console.log(current)
     if (response === "True") {
         current = await (await fetch(omdb + input.value + '&page=' + page)).json()
         for (let i = 0; i < 10; i++) {
-            console.log(compteur)
             const div = document.createElement("div")
             div.classList.add('div')
             const img = document.createElement("img")
             img.src = current.Search[compteur].Poster
-            img.alt = 'Poster'
+            img.alt = 'Poster introuvable'
             const p = document.createElement("p")
             const a = document.createElement("a")
             a.href = 'movie.html?id=' + current.Search[compteur].imdbID
-            console.log(current)
             a.innerHTML = current.Search[compteur].Title
             p.appendChild(a)
             div.appendChild(p)
@@ -51,4 +48,8 @@ bouton.addEventListener('click', async function() {
     page += 1
     compteur = 0
     await affiche()
+})
+
+form.addEventListener('submit', function(event) {
+    event.preventDefault()
 })

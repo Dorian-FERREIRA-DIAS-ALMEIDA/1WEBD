@@ -16,13 +16,15 @@ async function tendance(id, div) {
 
     const img = document.createElement("img")
     const a = document.createElement("a")
+    const resume = document.createElement("p")
 
     a.textContent = film.Title
-    img.src = film.Poster
     a.href = 'movie.html?id=' + id
+    img.src = film.Poster
+    resume.innerHTML = film.Plot
     div.appendChild(a)
     div.appendChild(img)
-    console.log(film)
+    div.appendChild(resume)
 }
 
 tendance(violette_id, violette)
@@ -43,7 +45,6 @@ bouton.addEventListener('click', async function() {
         const p = document.createElement("p")
         const a = document.createElement("a")
         a.href = 'movie.html?id=' + current.Search[i].imdbID
-        console.log(current)
         a.innerHTML = current.Search[i].Title
         p.appendChild(a)
         div.appendChild(p)

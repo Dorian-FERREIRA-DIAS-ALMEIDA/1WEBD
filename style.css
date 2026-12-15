@@ -91,6 +91,7 @@ body{
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
+    margin-bottom: 50px;
 }
 
 #main {
@@ -98,4 +99,18 @@ body{
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
+}
+
+#ratings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.movie {
+    margin-top: 20px;
+}
+
+#release {
+    margin-bottom: 20px;
 }
