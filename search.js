@@ -2,7 +2,7 @@ const omdb ='https://www.omdbapi.com/?apikey=ca62fdeb&s='
 const body = document.querySelector('#main')
 const form = document.querySelector('#form')
 const input = document.querySelector('#input')
-const liste = document.querySelector('#liste')
+const liste = document.querySelector('#new')
 const bouton = document.querySelector('#button')
 body.appendChild(bouton)
 let compteur = 0
@@ -14,7 +14,7 @@ bouton.innerHTML = 'Afficher plus'
 async function affiche() {
     if (response === "True") {
         current = await (await fetch(omdb + input.value + '&page=' + page)).json()
-        for (let i = 0; i < 4; i++) {
+        for (let i = 0; i < 8; i++) {
             const div = document.createElement("div")
             div.classList.add('div')
             const img = document.createElement("img")
