@@ -14,7 +14,7 @@ bouton.innerHTML = 'Afficher plus'
 async function affiche() {
     if (response === "True") {
         current = await (await fetch(omdb + input.value + '&page=' + page)).json()
-        for (let i = 0; i < 10; i++) {
+        for (let i = 0; i < 4; i++) {
             const div = document.createElement("div")
             div.classList.add('div')
             const img = document.createElement("img")
@@ -24,6 +24,8 @@ async function affiche() {
             const a = document.createElement("a")
             a.href = 'movie.html?id=' + current.Search[compteur].imdbID
             a.innerHTML = current.Search[compteur].Title
+            a.style.textDecoration= "none"
+            a.style.color='aliceblue'
             p.appendChild(a)
             div.appendChild(p)
             div.appendChild(img)

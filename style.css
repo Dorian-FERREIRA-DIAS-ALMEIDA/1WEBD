@@ -6,32 +6,24 @@ html,body{
     color: aliceblue;
     min-height: 100%;
 }
-
-header  {
-    margin: 10px;
-    width: 100%;
-}
-
 #banner {
+    padding: 1px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
 }
-
 body{
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
-
 #film {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
-
 #footer{
     margin-top: auto;
     background-color: #191a1c;
@@ -47,7 +39,6 @@ body{
 #footer>#github{
     margin-right: 2rem;
 }
-
 .underline{
     margin:10px;
     color: aliceblue;
@@ -71,46 +62,67 @@ body{
 #search_bar{
     position-area: center;
 }
-
-#liste {
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    flex-direction: row;
-    flex-wrap: wrap;
-}
-
 .div {
     display: flex;
     align-items: center;
     flex-direction: column;
+    min-width: 0;
+    max-width: max-content;
 }
-
+.div img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 .film {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
-    margin-bottom: 50px;
+    min-width: 0;
+    max-width: max-content;
 }
-
+.film img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 #main {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
 }
-
 #ratings {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-
+#liste{
+    display: flex;
+    flex-direction: row;
+}
 .movie {
     margin-top: 20px;
 }
-
 #release {
     margin-bottom: 20px;
+}
+.film,.div{
+    margin: 1rem;
+    border: aliceblue 1px solid;
+    font-size: 20px;
+}
+#new{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+#film {
+    margin: 1rem;
+    border: aliceblue 1px solid;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min-content;
 }
